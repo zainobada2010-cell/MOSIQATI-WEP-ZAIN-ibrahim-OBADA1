@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>موسيقاتي - MOSIQATI | متجر الآلات الموسيقية</title>
+<meta name="description" content="موسيقاتي - متجرك المتخصص في الآلات الموسيقية للمبتدئين والمحترفين">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">تخطى إلى المحتوى الرئيسي</a>
+
+<!-- Navbar -->
+<nav role="navigation" aria-label="التنقل الرئيسي">
+  <a href="#" onclick="showPage('home');return false;" class="logo" aria-label="موسيقاتي - الصفحة الرئيسية">
+    <img src="zain.png" class="zain" alt="موسيقاتي">
+  </a>
+  <ul class="nav-links" id="navLinks" role="list">
+    <li><a href="#" onclick="showPage('home');return false;">الرئيسية</a></li>
+    <li><a href="#" onclick="showPage('about');return false;">من نحن</a></li>
+    <li><a href="#" onclick="showPage('store');return false;">المتجر</a></li>
+      <li><a href="#" onclick="showPage('gifts');return false;"> الهدايا</a></li>
+    <li><a href="#" onclick="showPage('services');return false;">الخدمات</a></li>
+    <li><a href="#" onclick="showPage('offers');return false;">العروض</a></li>
+    <li><a href="#" onclick="showPage('contact');return false;">تواصل معنا</a></li>
+
+  </ul>
+  <div style="display:flex;gap:12px;align-items:center;justify-content:flex-end;">
+    <button class="cart-btn" onclick="toggleCart()" aria-label="سلة التسوق" aria-haspopup="dialog">
+      🛒 <span id="cartCount">0</span>
+    </button>
+    <button class="hamburger" onclick="toggleMenu()" aria-expanded="false" aria-controls="navLinks" aria-label="قائمة التنقل" id="hamburger">☰</button>
+  </div>
+</nav>
+
+<main id="main-content">
+
+  <!-- Page: Home -->
+  <div class="page active" id="page-home">
+  <!-- Hero -->
+  <section id="home" aria-labelledby="hero-heading">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="floating-notes" aria-hidden="true">
+      <span class="note">♪</span>
+      <span class="note">♫</span>
+      <span class="note">🎸</span>
+      <span class="note">♩</span>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge" aria-label="متجر موسيقي متخصص">🎵 متجرك الموسيقي المتخصص</div>
+      <h1 class="hero-title" id="hero-heading">
+        <span class="brand">MOSIQATI</span>
+        اكتشف عالم الموسيقى معنا
+      </h1>
+      <p class="hero-desc">
+        آلات موسيقية عالية الجودة للمبتدئين والمحترفين. اعزف، تعلم، وعبّر عن نفسك.
+      </p>
+      <div class="hero-actions">
+        <a href="#" onclick="showPage('store');return false;" class="btn-primary">تسوق الآن</a>
+        <a href="#" onclick="showPage('services');return false;" class="btn-outline">خدماتنا</a>
+      </div>
+      <div class="stats" role="list" aria-label="إحصائيات المتجر">
+        <div role="listitem">
+          <div class="stat-num">500+</div>
+          <div class="stat-label">منتج متاح</div>
+        </div>
+        <div role="listitem">
+          <div class="stat-num">2000+</div>
+          <div class="stat-label">عميل سعيد</div>
+        </div>
+        <div role="listitem">
+          <div class="stat-num">10+</div>
+          <div class="stat-label">سنوات خبرة</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </div><!-- end page-home -->
+
+  <!-- Page: Store -->
+  <div class="page" id="page-store">
+  <section id="store" aria-labelledby="store-heading">
+    <h2 class="section-title" id="store-heading">🎸 <span>المتجر</span></h2>
+    <div class="section-divider" aria-hidden="true"></div>
+    <p class="section-desc">مجموعة متنوعة من أفضل الآلات الموسيقية بأسعار منافسة</p>
+    <div class="products-grid" role="list">
+
+      <article class="product-card" role="listitem">
+        <div class="product-img" aria-hidden="true"><img src="4825.jpg" alt="جيتار كلاسيكي احترافي"></div>
+        <div class="product-body">
+          <p class="product-cat">آلات وترية</p>
+          <h3>جيتار كلاسيكي احترافي</h3>
+          <p style="color:var(--text-muted);font-size:.9rem;">خشب طبيعي فاخر، صوت دافئ، مناسب للمبتدئين والمحترفين</p>
+          <p class="product-price"><span class="product-old"></span>120 د.أ</p>
+          <button class="add-cart" onclick="addToCart('جيتار كلاسيكي', 120)" aria-label="إضافة جيتار كلاسيكي احترافي إلى السلة">+ أضف للسلة</button>
+        </div>
+      </article>
+
+      <article class="product-card" role="listitem">
+        <div class="product-img" aria-hidden="true"><img src="drums.jpg" alt="طقم طبول كامل"></div>
+        <div class="product-body">
+          <p class="product-cat">إيقاع</p>
+          <h3>طقم طبول كامل</h3>
+          <p style="color:var(--text-muted);font-size:.9rem;">5 قطع احترافية، صوت قوي وواضح، خشب بتش عالي الجودة</p>
+          <p class="product-price">350 د.أ</p>
+          <button class="add-cart" onclick="addToCart('طقم طبول', 350)" aria-label="إضافة طقم طبول كامل إلى السلة">+ أضف للسلة</button>
+        </div>
+      </article>
+
+      <article class="product-card" role="listitem">
+        <div class="product-img" aria-hidden="true"><img src="piano.jpg" alt="بيانو رقمي 61 مفتاح"></div>
+        <div class="product-body">
+          <p class="product-cat">لوحة مفاتيح</p>
+          <h3>بيانو رقمي 61 مفتاح</h3>
+          <p style="color:var(--text-muted);font-size:.9rem;">200  
+           
+          صوت مدمج، وظيفة التسجيل، مثالي للتعلم للمبتدئين والمتقدمين</p>
+          <p class="product-price"><span class="product-old"></span>220 د.أ</p>
+          <button class="add-cart" onclick="addToCart('بيانو رقمي', 220)" aria-label="إضافة بيانو رقمي 61 مفتاح إلى السلة">+ أضف للسلة</button>
+        </div>
+      </article>
+
+      <article class="product-card" role="listitem">
+        <div class="product-img" aria-hidden="true"><img src="trumpet.jpg" alt="ترومبيت نحاسي"></div>
+        <div class="product-body">
+          <p class="product-cat">نفخية</p>
+          <h3>ترومبيت نحاسي</h3>
+          <p style="color:var(--text-muted);font-size:.9rem;">نحاس عالي الجودة، مع حقيبة حمل مجانية</p>
+          <p class="product-price">180 د.أ</p>
+          <button class="add-cart" onclick="addToCart('ترومبيت', 180)" aria-label="إضافة ترومبيت نحاسي إلى السلة">+ أضف للسلة</button>
+        </div>
+      </article>
+
+      <article class="product-card" role="listitem">
+        <div class="product-img" aria-hidden="true"><img src="violin.jpg" alt="كمان مبتدئين 4/4"></div>
+        <div class="product-body">
+          <p class="product-cat">كمان</p>
+          <h3>كمان مبتدئين 4/4</h3>
+          <p style="color:var(--text-muted);font-size:.9rem;">مثالي للطلاب، يشمل القوس والحقيبة</p>
+          <p class="product-price">95 د.أ</p>
+          <button class="add-cart" onclick="addToCart('كمان', 95)" aria-label="إضافة كمان مبتدئين 4/4 إلى السلة">+ أضف للسلة</button>
+        </div>
+      </article>
+
+      <article class="product-card" role="listitem">
+        <div class="product-img" aria-hidden="true"><img src="microphone.jpg" alt="ميكروفون استوديو USB"></div>
+        <div class="product-body">
+          <p class="product-cat">تسجيل</p>
+          <h3>ميكروفون استوديو USB</h3>
+          <p style="color:var(--text-muted);font-size:.9rem;">جودة استوديو احترافية، توصيل مباشر، plug & play</p>
+          <p class="product-price">75 د.أ</p>
+          <button class="add-cart" onclick="addToCart('ميكروفون استوديو', 75)" aria-label="إضافة ميكروفون استوديو USB إلى السلة">+ أضف للسلة</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+  </div><!-- end page-store -->
+
+  <!-- Page: Services -->
+  <div class="page" id="page-services">
+  <section id="services" aria-labelledby="services-heading">
+    <div style="max-width:1100px;margin:0 auto;padding:0;">
+      <h2 class="section-title" id="services-heading">⚙️ <span>خدماتنا</span></h2>
+      <div class="section-divider" aria-hidden="true"></div>
+      <p class="section-desc">نقدم مجموعة متكاملة من الخدمات الموسيقية</p>
+      <div class="services-grid" role="list">
+        <div class="service-card service-card-clickable" role="listitem" onclick="showPage('service-lessons')" tabindex="0" onkeypress="if(event.key==='Enter')showPage('service-lessons')" aria-label="اضغط للمزيد عن دروس خاصة">
+          <span class="service-icon" aria-hidden="true">🎓</span>
+          <h3>دروس خاصة</h3>
+          <p>دروس مع معلمين محترفين للمبتدئين والمتقدمين، أونلاين وحضوري</p>
+          <span class="service-more">اعرف أكثر ←</span>
+        </div>
+        <div class="service-card service-card-clickable" role="listitem" onclick="showPage('service-repair')" tabindex="0" onkeypress="if(event.key==='Enter')showPage('service-repair')" aria-label="اضغط للمزيد عن صيانة وإصلاح">
+          <span class="service-icon" aria-hidden="true">🔧</span>
+          <h3>صيانة وإصلاح</h3>
+          <p>خدمة صيانة متخصصة لجميع أنواع الآلات الموسيقية بأيدي خبراء</p>
+          <span class="service-more">اعرف أكثر ←</span>
+        </div>
+        <div class="service-card service-card-clickable" role="listitem" onclick="showPage('service-delivery')" tabindex="0" onkeypress="if(event.key==='Enter')showPage('service-delivery')" aria-label="اضغط للمزيد عن توصيل مجاني">
+          <span class="service-icon" aria-hidden="true">📦</span>
+          <h3>توصيل مجاني</h3>
+          <p>توصيل سريع ومجاني للطلبات فوق 50 دينار لجميع أنحاء الأردن
+            سرعة، أمان، وتغليف احترافي
+          </p>
+          <span class="service-more">اعرف أكثر ←</span>
+        </div>
+        <div class="service-card service-card-clickable" role="listitem" onclick="showPage('service-rental')" tabindex="0" onkeypress="if(event.key==='Enter')showPage('service-rental')" aria-label="اضغط للمزيد عن تأجير الآلات">
+          <span class="service-icon" aria-hidden="true">🎤</span>
+          <h3>تأجير الآلات</h3>
+          <p>تأجير يومي وأسبوعي وشهري لأجهزة الصوت والآلات للفعاليات</p>
+          <span class="service-more">اعرف أكثر ←</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  </div><!-- end page-services -->
+
+  <!-- Page: Service Detail - دروس خاصة -->
+  <div class="page" id="page-service-lessons">
+  <section aria-labelledby="service-lessons-heading" style="max-width:800px;margin:0 auto;padding:60px 24px;">
+    <button onclick="showPage('services')" class="btn-outline" style="margin-bottom:32px;display:inline-flex;align-items:center;gap:8px;">&#8594; رجوع للخدمات</button>
+    <div style="font-size:4rem;text-align:center;margin-bottom:24px;">🎓</div>
+    <h2 class="section-title" id="service-lessons-heading"><span>دروس خاصة</span></h2>
+    <div class="section-divider" aria-hidden="true"></div>
+    <p style="font-size:1.1rem;line-height:2;color:var(--text-muted);margin-bottom:24px;">نقدم دروسًا خاصة متخصصة مع نخبة من المعلمين الموسيقيين المحترفين، سواء كنت مبتدئًا تمسك آلتك لأول مرة أو متقدمًا تسعى للاحتراف.</p>
+    <div style="display:grid;gap:16px;margin-bottom:32px;">
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">🎸</span>
+        <h3>دروس جيتار وعود</h3>
+        <p>تعلم الأساسيات حتى الاحتراف، نظرية الموسيقى، والعزف الحر</p>
+      </div>
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">🎹</span>
+        <h3>دروس بيانو وكيبورد</h3>
+        <p>من قراءة النوتات الموسيقية وصولًا لأداء المقطوعات الكلاسيكية</p>
+      </div>
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">🥁</span>
+        <h3>دروس إيقاع وطبول</h3>
+        <p>تقنيات الضرب، الأنماط الإيقاعية، والتزامن مع الفرق الموسيقية</p>
+      </div>
+    </div>
+    <div style="background:var(--surface-2,#1a1a2e);border-radius:16px;padding:24px;margin-bottom:24px;">
+      <h3 style="color:var(--neon);margin-bottom:12px;">📋 تفاصيل الخدمة</h3>
+      <ul style="list-style:none;padding:0;display:grid;gap:10px;color:var(--text-muted);">
+        <li>✅ دروس أونلاين وحضورية</li>
+        <li>✅ مناهج مخصصة لكل مستوى</li>
+        <li>✅ جلسة تجريبية مجانية</li>
+        <li>✅ الدرس الواحد: 15 دينار | الباقة الشهرية (8 دروس): 100 دينار</li>
+      </ul>
+    </div>
+    <a href="#" onclick="showPage('contact');return false;" class="btn-primary" style="display:inline-flex;">احجز درسك الآن</a>
+  </section>
+  </div><!-- end page-service-lessons -->
+
+  <!-- Page: Service Detail - صيانة وإصلاح -->
+  <div class="page" id="page-service-repair">
+  <section aria-labelledby="service-repair-heading" style="max-width:800px;margin:0 auto;padding:60px 24px;">
+    <button onclick="showPage('services')" class="btn-outline" style="margin-bottom:32px;display:inline-flex;align-items:center;gap:8px;">&#8594; رجوع للخدمات</button>
+    <div style="font-size:4rem;text-align:center;margin-bottom:24px;">🔧</div>
+    <h2 class="section-title" id="service-repair-heading"><span>صيانة وإصلاح</span></h2>
+    <div class="section-divider" aria-hidden="true"></div>
+    <p style="font-size:1.1rem;line-height:2;color:var(--text-muted);margin-bottom:24px;">نوفر خدمة صيانة شاملة لجميع أنواع الآلات الموسيقية على يد فنيين متخصصين بخبرة تزيد على 10 سنوات.</p>
+    <div style="display:grid;gap:16px;margin-bottom:32px;">
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">🎸</span>
+        <h3>إصلاح الآلات الوترية</h3>
+        <p>تبديل الأوتار، ضبط الجسر، إصلاح الكسر، وتلميع الجسم</p>
+      </div>
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">🎹</span>
+        <h3>صيانة البيانو والكيبورد</h3>
+        <p>ضبط المفاتيح، تصليح الدوائر الإلكترونية، واستبدال القطع</p>
+      </div>
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">🥁</span>
+        <h3>إصلاح الطبول والإيقاع</h3>
+        <p>تبديل الجلود، إصلاح الهياكل، وضبط الصوت</p>
+      </div>
+    </div>
+    <div style="background:var(--surface-2,#1a1a2e);border-radius:16px;padding:24px;margin-bottom:24px;">
+      <h3 style="color:var(--neon);margin-bottom:12px;">📋 تفاصيل الخدمة</h3>
+      <ul style="list-style:none;padding:0;display:grid;gap:10px;color:var(--text-muted);">
+        <li>✅ تشخيص مجاني للعطل</li>
+        <li>✅ ضمان 3 أشهر على الإصلاح</li>
+        <li>✅ استلام وتوصيل متاح</li>
+        <li>✅ الأسعار تبدأ من 10 دنانير حسب نوع العطل</li>
+      </ul>
+    </div>
+    <a href="#" onclick="showPage('contact');return false;" class="btn-primary" style="display:inline-flex;">أرسل آلتك للصيانة</a>
+  </section>
+  </div><!-- end page-service-repair -->
+
+  <!-- Page: Service Detail - توصيل مجاني -->
+  <div class="page" id="page-service-delivery">
+  <section aria-labelledby="service-delivery-heading" style="max-width:800px;margin:0 auto;padding:60px 24px;">
+    <button onclick="showPage('services')" class="btn-outline" style="margin-bottom:32px;display:inline-flex;align-items:center;gap:8px;">&#8594; رجوع للخدمات</button>
+    <div style="font-size:4rem;text-align:center;margin-bottom:24px;">📦</div>
+    <h2 class="section-title" id="service-delivery-heading"><span>توصيل مجاني</span></h2>
+    <div class="section-divider" aria-hidden="true"></div>
+    <p style="font-size:1.1rem;line-height:2;color:var(--text-muted);margin-bottom:24px;">نوصل طلبك أينما كنت في الأردن بسرعة وأمان تامين. نحرص على تغليف الآلات الموسيقية بشكل احترافي لضمان وصولها سليمة.</p>
+    <div style="display:grid;gap:16px;margin-bottom:32px;">
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">🚚</span>
+        <h3>توصيل سريع خلال 24-48 ساعة</h3>
+        <p>نضمن وصول طلبك في أسرع وقت ممكن لجميع محافظات الأردن</p>
+      </div>
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">📦</span>
+        <h3>تغليف احترافي آمن</h3>
+        <p>نستخدم مواد تغليف عالية الجودة لحماية آلتك الموسيقية خلال الشحن</p>
+      </div>
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">🔍</span>
+        <h3>تتبع الطلب مباشرة</h3>
+        <p>تابع حالة طلبك لحظة بلحظة عبر رقم التتبع الخاص بك</p>
+      </div>
+    </div>
+    <div style="background:var(--surface-2,#1a1a2e);border-radius:16px;padding:24px;margin-bottom:24px;">
+      <h3 style="color:var(--neon);margin-bottom:12px;">📋 تفاصيل الخدمة</h3>
+      <ul style="list-style:none;padding:0;display:grid;gap:10px;color:var(--text-muted);">
+        <li>✅ توصيل مجاني للطلبات فوق 50 دينار</li>
+        <li>✅ رسوم التوصيل 3 دنانير للطلبات دون الحد</li>
+        <li>✅ تغطية لجميع محافظات الأردن</li>
+        <li>✅ ضمان استرجاع خلال 14 يومًا</li>
+      </ul>
+    </div>
+    <a href="#" onclick="showPage('store');return false;" class="btn-primary" style="display:inline-flex;">تسوق الآن</a>
+  </section>
+  </div><!-- end page-service-delivery -->
+
+  <!-- Page: Service Detail - تأجير الآلات -->
+  <div class="page" id="page-service-rental">
+  <section aria-labelledby="service-rental-heading" style="max-width:800px;margin:0 auto;padding:60px 24px;">
+    <button onclick="showPage('services')" class="btn-outline" style="margin-bottom:32px;display:inline-flex;align-items:center;gap:8px;">&#8594; رجوع للخدمات</button>
+    <div style="font-size:4rem;text-align:center;margin-bottom:24px;">🎤</div>
+    <h2 class="section-title" id="service-rental-heading"><span>تأجير الآلات</span></h2>
+    <div class="section-divider" aria-hidden="true"></div>
+    <p style="font-size:1.1rem;line-height:2;color:var(--text-muted);margin-bottom:24px;">هل تحتاج آلة موسيقية أو معدات صوت لفعالية خاصة أو حفلة؟ نوفر خدمة تأجير مرنة بأسعار تنافسية تناسب جميع المناسبات.</p>
+    <div style="display:grid;gap:16px;margin-bottom:32px;">
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">🎸</span>
+        <h3>تأجير الآلات الموسيقية</h3>
+        <p>جيتار، بيانو، كمان، طبول وأكثر - يومي وأسبوعي وشهري</p>
+      </div>
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">🔊</span>
+        <h3>تأجير أجهزة الصوت</h3>
+        <p>مكبرات صوت، ميكسرات، ميكروفونات لحفلاتك وفعالياتك</p>
+      </div>
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">🎪</span>
+        <h3>باقات الفعاليات الكاملة</h3>
+        <p>باقات متكاملة لحفلات الأعراس والمهرجانات والفعاليات الشركاتية</p>
+      </div>
+    </div>
+    <div style="background:var(--surface-2,#1a1a2e);border-radius:16px;padding:24px;margin-bottom:24px;">
+      <h3 style="color:var(--neon);margin-bottom:12px;">📋 تفاصيل الخدمة</h3>
+      <ul style="list-style:none;padding:0;display:grid;gap:10px;color:var(--text-muted);">
+        <li>✅ الإيجار اليومي يبدأ من 10 دنانير</li>
+        <li>✅ التوصيل والاستلام متاح</li>
+        <li>✅ التأمين يشمل جميع الآلات</li>
+        <li>✅ متاح للحجز مسبقًا</li>
+      </ul>
+    </div>
+    <a href="#" onclick="showPage('contact');return false;" class="btn-primary" style="display:inline-flex;">احجز الآن</a>
+  </section>
+  </div><!-- end page-service-rental -->
+
+  <!-- Page: Offers -->
+  <div class="page" id="page-offers">
+  <section id="offers" aria-labelledby="offers-heading">
+    <h2 class="section-title" id="offers-heading">🎁 <span>العروض</span></h2>
+    <div class="section-divider" aria-hidden="true"></div>
+    <div class="offers-grid" role="list">
+      <div class="offer-card purple" role="listitem">
+        <h3>عروض الصيف</h3>
+        <p>خصم 30% على جميع الجيتارات والأوتار حتى نهاية الشهر</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;">
+          <a href="#" onclick="showPage('offer-summer');return false;" class="btn-outline" style="font-size:.9rem;padding:10px 20px;border-color:rgba(255,255,255,0.4);color:#fff;">اعرف أكثر ←</a>
+          <a href="#" onclick="showPage('store');return false;" class="btn-primary" style="font-size:.95rem;padding:12px 24px;">تسوق الآن</a>
+        </div>
+      </div>
+      <div class="offer-card dark" role="listitem">
+        <h3>ابدأ رحلتك الموسيقية</h3>
+        <p>جيتار مبتدئين + 4 دروس مجانية + كتاب تعليمي بسعر واحد
+          <br>
+        </p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;">
+          <a href="#" onclick="showPage('offer-beginner');return false;" class="btn-outline" style="font-size:.9rem;padding:10px 20px;border-color:rgba(255,255,255,0.4);color:#fff;">اعرف أكثر ←</a>
+          <a href="#" onclick="showPage('contact');return false;" class="btn-primary" style="font-size:.95rem;padding:12px 24px;">اطلب الآن</a>
+        </div>
+      </div>
+      <div class="offer-card dark" role="listitem">
+        <h3>دورات للمحترفين </h3>
+        <p>جيتار + دروس مجانية + كتاب تعليمي+
+تقييم شامل لمستواك الحالي 
+          <br>
+        </p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;">
+          <a href="#" onclick="showPage('offer-pro');return false;" class="btn-outline" style="font-size:.9rem;padding:10px 20px;border-color:rgba(255,255,255,0.4);color:#fff;">اعرف أكثر ←</a>
+          <a href="#" onclick="showPage('contact');return false;" class="btn-primary" style="font-size:.95rem;padding:12px 24px;">اطلب الآن</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  </div><!-- end page-offers -->
+
+  <!-- Page: Offer Detail - عروض الصيف -->
+  <div class="page" id="page-offer-summer">
+  <section aria-labelledby="offer-summer-heading" style="max-width:800px;margin:0 auto;padding:60px 24px;">
+    <button onclick="showPage('offers')" class="btn-outline" style="margin-bottom:32px;display:inline-flex;align-items:center;gap:8px;">&#8594; رجوع للعروض</button>
+    <div style="font-size:4rem;text-align:center;margin-bottom:24px;">☀️</div>
+    <h2 class="section-title" id="offer-summer-heading"><span>عروض الصيف</span></h2>
+    <div class="section-divider" aria-hidden="true"></div>
+    <p style="font-size:1.1rem;line-height:2;color:var(--text-muted);margin-bottom:24px;">استغل موسم الصيف واحصل على خصم 30% على جميع الجيتارات والأوتار. سواء كنت مبتدئاً تبحث عن أول آلة لك، أو محترفاً يريد ترقية معداته — هذا هو وقتك.</p>
+    <div style="display:grid;gap:16px;margin-bottom:32px;">
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">🎸</span>
+        <h3>جيتارات كلاسيكية وكهربائية</h3>
+        <p>خصم 30% على جميع الموديلات المتاحة في المتجر</p>
+      </div>
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">🎵</span>
+        <h3>أوتار وإكسسوارات</h3>
+        <p>أوتار فاخرة، ريشات، حوامل، وحقائب بسعر مخفض</p>
+      </div>
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">📦</span>
+        <h3>توصيل مجاني مع العرض</h3>
+        <p>جميع الطلبات ضمن العرض تشمل توصيلاً مجانياً لجميع أنحاء الأردن</p>
+      </div>
+    </div>
+    <div style="background:var(--surface-2,#1a1a2e);border-radius:16px;padding:24px;margin-bottom:24px;">
+      <h3 style="color:var(--neon);margin-bottom:12px;">📋 تفاصيل العرض</h3>
+      <ul style="list-style:none;padding:0;display:grid;gap:10px;color:var(--text-muted);">
+        <li>✅ الخصم 30% على جميع الجيتارات والأوتار</li>
+        <li>✅ العرض ساري حتى نهاية الشهر</li>
+        <li>✅ لا يشترط حد أدنى للشراء</li>
+        <li>✅ يمكن تطبيق العرض مع خيار التقسيط</li>
+      </ul>
+    </div>
+    <a href="#" onclick="showPage('store');return false;" class="btn-primary" style="display:inline-flex;">تسوق الآن واستفد من العرض</a>
+  </section>
+  </div><!-- end page-offer-summer -->
+
+  <!-- Page: Offer Detail - ابدأ رحلتك الموسيقية -->
+  <div class="page" id="page-offer-beginner">
+  <section aria-labelledby="offer-beginner-heading" style="max-width:800px;margin:0 auto;padding:60px 24px;">
+    <button onclick="showPage('offers')" class="btn-outline" style="margin-bottom:32px;display:inline-flex;align-items:center;gap:8px;">&#8594; رجوع للعروض</button>
+    <div style="font-size:4rem;text-align:center;margin-bottom:24px;">🎓</div>
+    <h2 class="section-title" id="offer-beginner-heading"><span>ابدأ رحلتك الموسيقية</span></h2>
+    <div class="section-divider" aria-hidden="true"></div>
+    <p style="font-size:1.1rem;line-height:2;color:var(--text-muted);margin-bottom:24px;">الباقة المثالية لمن يريد البدء من الصفر. كل ما تحتاجه في باقة واحدة بسعر استثنائي — آلة، تعليم، ومرجع تعليمي.</p>
+    <div style="display:grid;gap:16px;margin-bottom:32px;">
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">🎸</span>
+        <h3>جيتار مبتدئين</h3>
+        <p>جيتار كلاسيكي مناسب للمبتدئين مع حقيبة حمل وريشات مجانية</p>
+      </div>
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">🎓</span>
+        <h3>4 دروس خاصة مجانية</h3>
+        <p>مع معلم متخصص، أونلاين أو حضوري حسب رغبتك</p>
+      </div>
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">📖</span>
+        <h3>كتاب تعليمي</h3>
+        <p>دليل شامل من الصفر لتعلم الجيتار بخطوات مبسطة</p>
+      </div>
+    </div>
+    <div style="background:var(--surface-2,#1a1a2e);border-radius:16px;padding:24px;margin-bottom:24px;">
+      <h3 style="color:var(--neon);margin-bottom:12px;">📋 تفاصيل الباقة</h3>
+      <ul style="list-style:none;padding:0;display:grid;gap:10px;color:var(--text-muted);">
+        <li>✅ سعر الباقة الكاملة: 150 دينار فقط (بدلاً من 210)</li>
+        <li>✅ الدروس تُحجز بعد الاستلام مباشرة</li>
+        <li>✅ صالحة للعمر من 10 سنوات فما فوق</li>
+        <li>✅ ضمان استرجاع خلال 14 يوماً</li>
+      </ul>
+    </div>
+    <a href="#" onclick="showPage('contact');return false;" class="btn-primary" style="display:inline-flex;">اطلب الباقة الآن</a>
+  </section>
+  </div><!-- end page-offer-beginner -->
+
+  <!-- Page: Offer Detail - دورات للمحترفين والمبتدئين -->
+  <div class="page" id="page-offer-pro">
+  <section aria-labelledby="offer-pro-heading" style="max-width:800px;margin:0 auto;padding:60px 24px;">
+    <button onclick="showPage('offers')" class="btn-outline" style="margin-bottom:32px;display:inline-flex;align-items:center;gap:8px;">&#8594; رجوع للعروض</button>
+    <div style="font-size:4rem;text-align:center;margin-bottom:24px;">🎤</div>
+    <h2 class="section-title" id="offer-pro-heading"><span>دورات للمحترفين </span></h2>
+    <div class="section-divider" aria-hidden="true"></div>
+    <p style="font-size:1.1rem;line-height:2;color:var(--text-muted);margin-bottom:24px;">دورات موسيقية شاملة مصممة لجميع المستويات — سواء كنت تبدأ حديثاً أو تريد الارتقاء بمستواك. باقة متكاملة تشمل الآلة والتعليم والمحتوى.</p>
+    <div style="display:grid;gap:16px;margin-bottom:32px;">
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">🎸</span>
+        <h3>جيتار مُختار حسب مستواك</h3>
+        <p>نساعدك في اختيار الجيتار المناسب لمستواك وأسلوبك الموسيقي</p>
+      </div>
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">🎓</span>
+        <h3>دروس مجانية متعددة</h3>
+        <p>جلسات تعليمية مع معلمين متخصصين، منهج مرن يناسب جدولك</p>
+      </div>
+      <div class="service-card" style="text-align:right;">
+        <span class="service-icon">📖</span>
+        <h3>كتاب تعليمي + محتوى رقمي</h3>
+        <p>مرجع ورقي + محتوى فيديو تعليمي للمتابعة في أي وقت</p>
+      </div>
+    </div>
+    <div style="background:var(--surface-2,#1a1a2e);border-radius:16px;padding:24px;margin-bottom:24px;">
+      <h3 style="color:var(--neon);margin-bottom:12px;">📋 تفاصيل الدورة</h3>
+      <ul style="list-style:none;padding:0;display:grid;gap:10px;color:var(--text-muted);">
+        <li>✅ متاحة للمبتدئين والمتوسطين والمحترفين</li>
+        <li>✅ دروس أونلاين وحضورية</li>
+        <li>✅ شهادة إتمام الدورة</li>
+        <li>✅ تواصل مع المعلم خارج أوقات الدروس</li>
+      </ul>
+    </div>
+    <a href="#" onclick="showPage('contact');return false;" class="btn-primary" style="display:inline-flex;">سجّل في الدورة الآن</a>
+  </section>
+  </div><!-- end page-offer-pro -->
+
+  <!-- Page: About -->
+  <div class="page" id="page-about">
+  <section id="about" aria-labelledby="about-heading" style="margin:0 auto;">
+    <h2 id="about-heading">🎵 <span style="color:var(--neon)">من نحن</span></h2>
+    <div class="section-divider" aria-hidden="true" style="margin:0 0 32px;"></div>
+    <p>موسيقاتي هو متجر موسيقي متخصص تأسس عام 2014 في عمّان، الأردن. نحن شغوفون بالموسيقى ونؤمن أن الموسيقى حق للجميع، سواء كنت مبتدئاً تمسك آلتك لأول مرة، أو محترفاً يبحث عن جودة لا تتنازل عنها.</p>
+    <p>نوفر أكثر من 500 منتج موسيقي من أشهر الماركات العالمية، مع خدمة عملاء على مدار الساعة وضمان استرجاع خلال 14 يوماً. فريقنا مكوّن من موسيقيين محترفين يفهمون احتياجاتك حقاً.</p>
+    <div class="about-values" role="list" aria-label="قيمنا">
+      <span class="value-tag" role="listitem">✔ جودة مضمونة</span>
+      <span class="value-tag" role="listitem">✔ أسعار منافسة</span>
+      <span class="value-tag" role="listitem">✔ دعم فني متخصص</span>
+      <span class="value-tag" role="listitem">✔ إمكانية وصول للجميع</span>
+    </div>
+  </section>
+  </div><!-- end page-about -->
+
+  <!-- Page: Contact -->
+  <div class="page" id="page-contact">
+  <section id="contact" aria-labelledby="contact-heading" style="max-width:1100px;margin:0 auto;">
+    <h2 class="section-title" id="contact-heading">📞 <span style="color:var(--neon)">تواصل معنا</span></h2>
+    <div class="section-divider" aria-hidden="true"></div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>نسعد بخدمتك دائماً</h3>
+        <p>فريقنا جاهز للإجابة على جميع استفساراتك</p>
+        <div class="contact-detail" role="group" aria-label="العنوان">
+          <span aria-hidden="true">📍</span>
+          <span>اربد، الأردن - شارع الشهيد وصفي التل</span>
+        </div>
+        <div class="contact-detail" role="group" aria-label="الهاتف">
+          <span aria-hidden="true">📞</span>
+          <a href="tel:+962799999999" style="color:var(--text-muted);text-decoration:none;">0785805556</a>
+        </div>
+        <div class="contact-detail" role="group" aria-label="البريد الإلكتروني">
+          <span aria-hidden="true">📧</span>
+          <a href="mailto:zainoobada@hotmail.com" style="color:var(--text-muted);text-decoration:none;">zainoobada@hotmail.com</a>
+        </div>
+        <div class="contact-detail" role="group" aria-label="ساعات العمل">
+          <span aria-hidden="true">🕐</span>
+          <span>الأحد - الخميس: 9ص - 8م</span>
+        </div>
+      </div>
+      <form onsubmit="submitForm(event)" novalidate aria-label="نموذج التواصل">
+        <div>
+          <label for="name">الاسم الكامل <span aria-hidden="true" style="color:#ef4444">*</span></label>
+          <input type="text" id="name" name="name" placeholder="أدخل اسمك الكامل" required aria-required="true" autocomplete="name">
+        </div>
+        <div>
+          <label for="email">البريد الإلكتروني <span aria-hidden="true" style="color:#ef4444">*</span></label>
+          <input type="email" id="email" name="email" placeholder="example@email.com" required aria-required="true" autocomplete="email">
+        </div>
+        <div>
+          <label for="subject">الموضوع</label>
+          <select id="subject" name="subject" aria-label="اختر موضوع الرسالة">
+            <option value="">اختر موضوعاً</option>
+            <option>استفسار عن منتج</option>
+            <option>طلب صيانة</option>
+            <option>الدروس الموسيقية</option>
+            <option>شكوى أو اقتراح</option>
+          </select>
+        </div>
+        <div>
+          <label for="message">رسالتك <span aria-hidden="true" style="color:#ef4444">*</span></label>
+          <textarea id="message" name="message" placeholder="اكتب رسالتك هنا..." required aria-required="true" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;justify-content:center;">إرسال الرسالة</button>
+      </form>
+    </div>
+  </section>
+  </div><!-- end page-contact -->
+
+</main>
+
+<!-- Page: Gifts -->
+<div class="page" id="page-gifts">
+  <section id="gifts" aria-labelledby="gifts-heading">
+    <h2 class="section-title" id="gifts-heading">🎁 <span>صفحة الهدايا</span></h2>
+    <div class="section-divider" aria-hidden="true"></div>
+    <p class="section-desc">أهدِ شخصاً تحبه تجربة موسيقية لا تُنسى — اختر الهدية، وأرسلها باسمه</p>
+
+    <div class="gifts-grid">
+
+      <article class="product-card" role="listitem">
+        <div class="product-img" aria-hidden="true"><img src="violin.jpg" alt="كمان مبتدئين 4/4"></div>
+        <div class="product-body">
+          <p class="product-cat">كمان</p>
+          <h3>كمان مبتدئين 4/4</h3>
+          <p style="color:var(--text-muted);font-size:.9rem;">مثالي للطلاب، يشمل القوس والحقيبة</p>
+          <p class="product-price">95 د.أ</p>
+          <button class="add-cart" onclick="openGiftModal('كمان مبتدئين 4/4', 95)" aria-label="إضافة كمان مبتدئين 4/4 إلى السلة">اهدِ الآن</button>
+        </div>
+      </article>
+
+      <article class="product-card" role="listitem">
+        <div class="product-img" aria-hidden="true"><img src="trumpet.jpg" alt="ترومبيت نحاسي"></div>
+        <div class="product-body">
+          <p class="product-cat">نفخية</p>
+          <h3>ترومبيت نحاسي</h3>
+          <p style="color:var(--text-muted);font-size:.9rem;">نحاس عالي الجودة، مع حقيبة حمل مجانية</p>
+          <p class="product-price">180 د.أ</p>
+          <button class="add-cart" onclick="openGiftModal('ترومبيت نحاسي', 180)" aria-label="إضافة ترومبيت نحاسي إلى السلة">اهدِ الآن</button>
+        </div>
+      </article>
+
+      <article class="product-card" role="listitem">
+        <div class="product-img" aria-hidden="true"><img src="piano.jpg" alt="بيانو رقمي 61 مفتاح"></div>
+        <div class="product-body">
+          <p class="product-cat">لوحة مفاتيح</p>
+          <h3>بيانو رقمي 61 مفتاح</h3>
+          <p style="color:var(--text-muted);font-size:.9rem;">200  
+           
+          صوت مدمج، وظيفة التسجيل</p>
+          <p class="product-price"><span class="product-old"></span>220 د.أ</p>
+          <button class="add-cart" onclick="openGiftModal('بيانو رقمي', 220)" aria-label="إضافة بيانو رقمي 61 مفتاح إلى السلة">اهدِ الآن</button>
+        </div>
+      </article>
+
+      <article class="product-card" role="listitem">
+        <div class="product-img" aria-hidden="true"><img src="microphone.jpg" alt="ميكروفون استوديو USB"></div>
+        <div class="product-body">
+          <p class="product-cat">تسجيل</p>
+          <h3>ميكروفون استوديو USB</h3>
+          <p style="color:var(--text-muted);font-size:.9rem;">جودة استوديو احترافية، توصيل مباشر، plug & play وملحقات إضافية</p>
+          <p class="product-price">75 د.أ</p>
+          <button class="add-cart" onclick="openGiftModal('ميكروفون استوديو', 75)" aria-label="إضافة ميكروفون استوديو USB إلى السلة">اهدِ الآن</button>
+        </div>
+      </article>
+
+
+      <article class="product-card" role="listitem">
+        <div class="product-img" aria-hidden="true"><img src="4825.jpg" alt="طقم طبول كامل"></div>
+        <div class="product-body">
+          <p class="product-cat">إيقاع</p>
+          <h3>طقم طبول كامل</h3>
+          <p style="color:var(--text-muted);font-size:.9rem;">خشب طبيعي فاخر، صوت دافئ، مناسب للمبتدئين والمحترفين</p>
+          <p class="product-price">120 د.أ</p>
+          <button class="add-cart" onclick="openGiftModal('طقم طبول', 120)" aria-label="إضافة طقم طبول كامل إلى السلة">اهدِ الآن</button>
+        </div>
+      </article>
+
+       <article class="product-card" role="listitem">
+        <div class="product-img" aria-hidden="true"><img src="drums.jpg" alt="طقم طبول كامل"></div>
+        <div class="product-body">
+          <p class="product-cat">إيقاع</p>
+          <h3>طقم طبول كامل</h3>
+          <p style="color:var(--text-muted);font-size:.9rem;">5 قطع احترافية، صوت قوي وواضح، خشب بتش عالي الجودة</p>
+          <p class="product-price">350 د.أ</p>
+          <button class="add-cart" onclick="openGiftModal('طقم طبول', 350)" aria-label="إضافة طقم طبول كامل إلى السلة">اهدِ الآن</button>
+        </div>
+      </article>
+
+      <article class="product-card" role="listitem">
+        <div class="product-img" aria-hidden="true"><img src="ALAT MOSEEQEYAH.jpg" alt="كمان مبتدئين 4/4"></div>
+        <div class="product-body">
+          <p class="product-cat">طقم معدات موسيقية</p>
+          <h3>جميع المعدات الموسيقية</h3>
+          <p style="color:var(--text-muted);font-size:.9rem;">مثالي للطلاب، يشمل القوس والحقيبة وملحقات إضافية متنوعة</p>
+          <p class="product-price">1100 د.أ</p>
+          <button class="add-cart" onclick="openGiftModal('جميع المعدات الموسيقية', 1100)" aria-label="إضافة جميع المعدات الموسيقية إلى السلة">اهدِ الآن</button>
+        </div>
+      </article>
+
+      
+
+    </div>
+  </section>
+</div>
+
+<!-- Gift Modal -->
+<div class="modal-overlay" id="giftModal" role="dialog" aria-modal="true" aria-labelledby="gift-modal-title" onclick="closeGiftOutside(event)">
+  <div class="modal gift-modal">
+    <div class="modal-header">
+      <h2 id="gift-modal-title" style="font-size:1.3rem;"> إرسال هدية</h2>
+      <button class="modal-close" onclick="closeGiftModal()" aria-label="إغلاق نافذة الهدية">✕</button>
+    </div>
+    <div class="gift-modal-body">
+      <p class="gift-modal-subtitle">أنت تُهدي: <strong id="giftItemName"></strong> — <span id="giftItemPrice"></span> د.أ</p>
+      <div class="gift-form">
+        <div>
+          <label for="giftRecipientName">اسم المُهدى إليه *</label>
+          <input type="text" id="giftRecipientName" placeholder="مثال: أحمد محمد">
+        </div>
+        <div>
+          <label for="giftRecipientContact">رقم هاتف / بريد المُهدى إليه *</label>
+          <input type="text" id="giftRecipientContact" placeholder="مثال: 079xxxxxxx أو email@example.com">
+        </div>
+        <div>
+          <label for="giftSenderName">اسمك (المُهدي)</label>
+          <input type="text" id="giftSenderName" placeholder="اسمك الكريم">
+        </div>
+        <div>
+          <label for="giftMessage">رسالة شخصية 💬</label>
+          <textarea id="giftMessage" rows="3" placeholder="اكتب رسالة تهنئة أو عبارة محبة للشخص..."></textarea>
+        </div>
+      </div>
+      <button class="btn-primary" style="width:100%;justify-content:center;margin-top:20px;" onclick="sendGift()">💌 أرسل الهدية الآن</button>
+    </div>
+  </div>
+</div>
+<!-- Cart Modal -->
+<div class="modal-overlay" id="cartModal" role="dialog" aria-modal="true" aria-labelledby="cart-title" onclick="closeCartOutside(event)">
+  <div class="modal">
+    <div class="modal-header">
+      <h2 id="cart-title" style="font-size:1.3rem;">🛒 سلة التسوق</h2>
+      <button class="modal-close" onclick="toggleCart()" aria-label="إغلاق سلة التسوق">✕</button>
+    </div>
+    <div id="cartItems"></div>
+    <div id="cartTotalRow" class="cart-total" aria-live="polite" style="display:none;">
+      <span>الإجمالي:</span>
+      <span id="cartTotal"></span>
+    </div>
+    <button class="btn-primary" style="width:100%;justify-content:center;margin-top:16px;" id="checkoutBtn" onclick="checkout()" style="display:none;">إتمام الطلب</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" aria-live="assertive" aria-atomic="true" role="status"></div>
+
+<div class="loading-screen" id="loadingScreen">
+    <div class="logo-3d-container">
+        <div class="logo-3d">
+            <div class="logo-face">MOSIQATI</div>
+            <div class="logo-face">MOSIQATI</div>
+            <div class="logo-face">MOSIQATI</div>
+            <div class="logo-face">MOSIQATI</div>
+            <div class="logo-face">MOSIQATI</div>
+            <div class="logo-face">MOSIQATI</div>
+            <div class="logo-face">MOSIQATI</div>
+        </div>
+    </div>
+    <div class="loading-text">MOSIQATI STORE</div>
+</div>
+<!-- زر الإعدادات -->
+<div class="dropdown" id="dropdown">
+    <button class="dropdown-toggle" onclick="toggleDropdown()">
+        ⚙️
+    </button>
+    <div class="dropdown-menu">
+        <a class="dropdown-item" onclick="toggleLanguage()">
+            <span class="dropdown-item-icon">🌐</span>
+        </a>
+        <a class="dropdown-item" onclick="toggleTheme()">
+            <span class="dropdown-item-icon">🌙</span>
+        </a>
+        <a class="dropdown-item" onclick="toggleReader()">
+            <span class="dropdown-item-icon">🔊</span>
+        </a>
+        <a class="dropdown-item font-size-item" onclick="changeFontSize(1)" title="تكبير الخط">
+            <span class="dropdown-item-icon" id="fontUpIcon">A+</span>
+        </a>
+        <a class="dropdown-item font-size-item" onclick="changeFontSize(-1)" title="تصغير الخط">
+            <span class="dropdown-item-icon" id="fontDownIcon">A-</span>
+        </a>
+    </div>
+</div>
+<footer>
+  <p><strong>MOSIQATI</strong> موسيقاتي &copy; 2026 | جميع الحقوق محفوظة</p>
+  <p style="margin-top:8px;">صُنع بـحب للموسيقيين في كل مكان
+    <br>
+       تصميم وتطوير زين العابدين ابراهيم عبادة
+
+    <br>
+
+    <a href="mailto:zainoobada@hotmail.com" target="_blank">zainoobada@hotmail.com</a>
+
+  </p>
+</footer>
+
+
